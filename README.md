@@ -118,3 +118,10 @@ src/main.zig    — CLI: array on stdin, ops (p/r/u/k/sum) as arguments
 ## License
 
 MIT
+
+<!-- sen-publish:links -->
+## Links
+
+- 📝 記事: https://qiita.com/sen-ltd/items/9ca5681927b6395143a5
+- 📝 dev.to: https://dev.to/sendotltd/building-a-fenwick-tree-bit-cli-in-zig-it-all-hangs-on-i-i-olog-n-prefix-sums-point-1bmm
+<!-- /sen-publish:links -->
